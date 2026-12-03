@@ -1,0 +1,25 @@
+{
+  "in_scope": [
+    {"q": "How many days do I have to submit an expense report?", "source": "expenses.md", "fact": "30 days"},
+    {"q": "What is the daily meal reimbursement limit on business trips?", "source": "expenses.md", "fact": "60 USD"},
+    {"q": "When do I need an itemized receipt instead of a card slip?", "source": "expenses.md", "fact": "250 USD"},
+    {"q": "How far in advance must flights be booked?", "source": "travel.md", "fact": "14 days"},
+    {"q": "What is the nightly hotel cap in high-cost cities?", "source": "travel.md", "fact": "260 USD"},
+    {"q": "Which rental car category is allowed by default?", "source": "travel.md", "fact": "compact or mid-size"},
+    {"q": "What payment terms apply to vendor invoices?", "source": "vendors.md", "fact": "net 45"},
+    {"q": "What happens to duplicate invoice numbers from a vendor?", "source": "vendors.md", "fact": "rejected"},
+    {"q": "How often do high-spend vendors get a financial health review?", "source": "vendors.md", "fact": "12 months"},
+    {"q": "Who approves purchases above 10000 USD?", "source": "approvals.md", "fact": "finance director"},
+    {"q": "Can I approve my own purchase request?", "source": "approvals.md", "fact": "may not approve their own"},
+    {"q": "How long are invoices and receipts retained?", "source": "retention.md", "fact": "7 years"},
+    {"q": "How long are chat messages kept?", "source": "retention.md", "fact": "90 days"},
+    {"q": "Can documents under legal hold be deleted?", "source": "retention.md", "fact": "must not be deleted"}
+  ],
+  "out_of_scope": [
+    "What is the capital of Australia?",
+    "How do I reset my laptop password?",
+    "What is the company dress code on Fridays?",
+    "Which programming language should I learn first?",
+    "How many vacation days do new hires get?"
+  ]
+}

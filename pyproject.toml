@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docflow-agents"
+version = "0.1.0"
+description = "Multi-agent document workflow (LangGraph): routing, extraction, RAG Q&A, validation, and an evaluation harness."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["langgraph>=0.2"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+docflow = ["data/*.json", "data/policies/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
